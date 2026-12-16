@@ -11,6 +11,7 @@ import Menu from "@/pages/Menu";
 import Cart from "@/pages/Cart";
 import About from "@/pages/About";
 import NotFound from "@/pages/not-found";
+import { IntroOpening } from "@/components/IntroOpening";
 import "@/lib/i18n";
 
 const queryClient = new QueryClient();
@@ -39,6 +40,7 @@ function App() {
       <QueryClientProvider client={queryClient}>
         <CartProvider>
           <TooltipProvider>
+            <IntroOpening />
             <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
               <Router />
             </WouterRouter>
